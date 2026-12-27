@@ -48,7 +48,7 @@ export default function App() {
         <Projects onSelectProject={setSelectedProject} />
         <Achievements />
         <Education />
-        <Contact />
+        <Contact onOpenResume={() => setResumeOpen(true)} />
       </main>
 
       <Footer />
