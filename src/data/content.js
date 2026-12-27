@@ -13,7 +13,7 @@ export const siteContent = {
     email: "venkateshtalluri12@gmail.com",
     links: {
       github: "https://github.com/TheCodeExplorer",
-      linkedin: null, // Add your LinkedIn profile URL here when ready
+      linkedin: "https://www.linkedin.com/in/venkatesh-talluri-9893a3217",
       portfolio: "https://thecodeexplorer.github.io/Portfolio-Venkatesh_Talluri/",
     },
   },
@@ -116,7 +116,7 @@ export const siteContent = {
         id: "experience-eduskills",
         role: "Python Full Stack Developer Virtual Internship",
         organization: "AICTE – EduSkills",
-        period: "Virtual Internship",
+        period: "April 2026 – June 2026",
         bullets: [
           "Completed internship learning activities focused on Python full-stack development.",
           "Gained exposure to application development concepts and programming fundamentals.",
@@ -172,8 +172,8 @@ export const siteContent = {
           "Clerk",
           "Tailwind CSS",
         ],
-        liveUrl: null,
-        repoUrl: null,
+        liveUrl: "https://project-management-gules-mu.vercel.app/",
+        repoUrl: "https://github.com/TheCodeExplorer/PRONOVA",
         architecture: {
           summary:
             "Full-stack workspace platform built with Next.js and React, authenticated with Clerk, state managed via Zustand, and backed by PostgreSQL through Prisma ORM.",
@@ -216,7 +216,7 @@ export const siteContent = {
         ],
         tech: ["Arduino", "Sensors", "Embedded Systems", "C/C++"],
         liveUrl: null,
-        repoUrl: null,
+        repoUrl: "https://github.com/TheCodeExplorer/iCradle",
         architecture: {
           summary:
             "Sensor inputs continuously report infant conditions to an Arduino microcontroller running embedded C/C++ logic to trigger automated cradle responses.",
@@ -333,15 +333,15 @@ export const siteContent = {
         title: "Programming in Java",
         issuer: "NPTEL",
         kind: "Certification",
-        url: null,
-        urlLabel: null,
+        url: "https://nptel.ac.in/noc/E_Certificate/NPTEL25CS57S115400018404437373",
+        urlLabel: "Credential",
       },
       {
         title: "The Joy of Computing Using Python",
         issuer: "NPTEL",
         kind: "Certification",
-        url: null,
-        urlLabel: null,
+        url: "https://nptel.ac.in/noc/E_Certificate/NPTEL24CS113S76490078004383261",
+        urlLabel: "Credential",
       },
       {
         title: "Advanced Computer Networks & Data Analytics Using Python",
@@ -351,18 +351,18 @@ export const siteContent = {
         urlLabel: null,
       },
       {
-        title: "Java",
+        title: "Java Programming",
         issuer: "Coursera",
         kind: "Certification",
-        url: null,
-        urlLabel: null,
+        url: "https://coursera.org/verify/9XMN8DR749KY",
+        urlLabel: "Credential",
       },
       {
-        title: "Data Analytics Using Java",
+        title: "Data Structures and Algorithms using Java",
         issuer: "Coursera",
         kind: "Certification",
-        url: null,
-        urlLabel: null,
+        url: "https://www.coursera.org/verify/ZW9B0NLWV1UK",
+        urlLabel: "Credential",
       },
       {
         title: "Google AI/ML Virtual Internship",
@@ -405,7 +405,7 @@ export const siteContent = {
         degree: "Intermediate – MPC",
         institution: "Narayana Junior College",
         location: "Vijayawada",
-        period: null,
+        period: "2021–2023",
         scoreLabel: "Percentage",
         score: "87.7%",
       },
