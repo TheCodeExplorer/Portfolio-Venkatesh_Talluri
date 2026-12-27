@@ -14,7 +14,7 @@ export const siteContent = {
     links: {
       github: "https://github.com/TheCodeExplorer",
       linkedin: "https://www.linkedin.com/in/venkatesh-talluri-9893a3217",
-      portfolio: "https://thecodeexplorer.github.io/Portfolio-Venkatesh_Talluri/",
+      portfolio: "https://portfolio-venkatesh-talluri.vercel.app/",
     },
   },
 

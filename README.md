@@ -1,5 +1,7 @@
 # Venkatesh Talluri — Developer Portfolio
 
+**Live Site:** [portfolio-venkatesh-talluri.vercel.app](https://portfolio-venkatesh-talluri.vercel.app/)
+
 A single-page developer portfolio built with React 18, Vite, Tailwind CSS, Framer Motion, and `lucide-react`.
 
 ## Local Development
