@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Venkatesh Talluri | Aspiring Software Engineer · Java · Web Development · SQL</title>
+    <meta
+      name="description"
+      content="Portfolio of Venkatesh Talluri, Computer Science Engineering student at QIS College of Engineering and Technology (2023–2027). Aspiring Software Engineer focused on Java, web development, SQL, and practical software solutions."
+    />
+    <meta name="author" content="Venkatesh Talluri" />
+    <meta name="theme-color" content="#1F4D3A" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Venkatesh Talluri | Aspiring Software Engineer" />
+    <meta
+      property="og:description"
+      content="Aspiring Software Engineer | Java | Web Development | SQL. B.Tech CSE student at QIS College of Engineering and Technology graduating in 2027."
+    />
+    <meta property="og:url" content="https://thecodeexplorer.github.io/Portfolio-Venkatesh_Talluri/" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Venkatesh Talluri | Aspiring Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Aspiring Software Engineer | Java | Web Development | SQL. Building practical software solutions through code, creativity and continuous learning."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Typography: DM Serif Display & DM Sans (non-render-blocking) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=DM+Serif+Display:ital@0;1&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=DM+Serif+Display:ital@0;1&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+
+    <!-- Prevent theme flash by applying persisted or system preference early -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (stored === "dark" || (!stored && prefersDark)) {
+            document.documentElement.classList.add("dark");
+          } else {
+            document.documentElement.classList.remove("dark");
+          }
+        } catch (_) {}
+      })();
+    </script>
+
+    <!-- Structured Data: Person -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Venkatesh Talluri",
+        "jobTitle": "Aspiring Software Engineer",
+        "email": "mailto:venkateshtalluri12@gmail.com",
+        "url": "https://thecodeexplorer.github.io/Portfolio-Venkatesh_Talluri/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ongole",
+          "addressRegion": "Andhra Pradesh",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "QIS College of Engineering and Technology"
+        },
+        "sameAs": [
+          "https://github.com/TheCodeExplorer"
+        ]
+      }
+    </script>
+  </head>
+  <body
+    class="bg-paper text-ink antialiased selection:bg-forest-soft selection:text-forest dark:bg-night-bg dark:text-night-text dark:selection:bg-forest dark:selection:text-night-text transition-colors duration-300"
+  >
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

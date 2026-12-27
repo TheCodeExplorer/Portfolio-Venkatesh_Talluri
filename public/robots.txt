@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thecodeexplorer.github.io/Portfolio-Venkatesh_Talluri/sitemap.xml
